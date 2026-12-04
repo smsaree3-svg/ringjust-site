@@ -550,7 +550,9 @@ footer a:hover{color:var(--ink)}
   // The desktop buttons show only once the installers are published, so a button never leads to a missing file.
   try{ fetch("https://api.github.com/repos/smsaree3-svg/ringjust-site/releases/latest",{headers:{Accept:"application/vnd.github+json"}}).then(function(r){ return r.ok?r.json():null; }).then(function(rel){
     if(!rel||!rel.assets) return; var have={}; rel.assets.forEach(function(a){ have[a.name]=a.browser_download_url; });
-    document.querySelectorAll("[data-file]").forEach(function(box){ var u=have[box.getAttribute("data-file")]; if(!u||!/^https:\/\/github\.com\//.test(u)) return;
+    document.querySelectorAll("[data-file]").forEach(function(box){ var f=box.getAttribute("data-file"), dot=f.lastIndexOf("."), u=have[f];
+      if(!u){ var stem=f.slice(0,dot), ext=f.slice(dot), best=""; Object.keys(have).forEach(function(n){ if(n.indexOf(stem+"-")===0&&n.slice(-ext.length)===ext&&n>best) best=n; }); if(best) u=have[best]; }
+      if(!u||!/^https:\/\/github\.com\//.test(u)) return;
       var a=document.createElement("a"); a.className="btn primary"; a.href=u; a.textContent=box.getAttribute("data-label"); box.textContent=""; box.appendChild(a); });
   }).catch(function(){}); }catch(e){}
 })();
