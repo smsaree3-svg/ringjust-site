@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phone system for home service companies | RingJust</title>
+<meta name="description" content="RingJust rings your whole crew, forwards to a mobile, and texts back the calls nobody could take. Free for 14 days, no card.">
+<meta property="og:title" content="You're under a sink and the phone rings. Who gets the job?">
+<meta property="og:description" content="RingJust rings the whole crew and texts back the calls you miss. Free for 14 days, no card.">
+<meta property="og:image" content="https://ringjust.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ringjust.com/home-services.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2748">
+<link rel="canonical" href="https://ringjust.com/home-services.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>try{var t=localStorage.getItem("rj-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<style>
+:root{
+  --bg:#FFFFFF; --soft:#F3F7FC; --surface:#FFFFFF; --ink:#0F2748; --muted:#5B6B82; --line:#E1E8F1;
+  --blue:#1479F0; --teal:#12B5D6; --green:#2FCF7F; --blue-soft:#E8F2FE; --green-soft:#E4F8EE;
+  --grad:linear-gradient(100deg,#1479F0 0%,#12B5D6 55%,#2FCF7F 100%);
+  --panel:#0F2748; --panel-2:#16335C; --panel-ink:#EAF1FA; --panel-muted:#9DB0C9;
+  --display:"Sora","Arial Black",system-ui,sans-serif;
+  --body:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --shadow:0 30px 70px -35px rgba(15,39,72,.45);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0A1322; --soft:#0E1A2E; --surface:#122138; --ink:#E8EEF7; --muted:#9AAAC0; --line:#21324C;
+    --blue:#4AA3FF; --blue-soft:#15294A; --green-soft:#12301F; --panel:#08101D; --panel-2:#10203A; --panel-ink:#E8EEF7; --panel-muted:#8FA2BC;
+    --shadow:0 30px 70px -35px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0A1322; --soft:#0E1A2E; --surface:#122138; --ink:#E8EEF7; --muted:#9AAAC0; --line:#21324C;
+  --blue:#4AA3FF; --blue-soft:#15294A; --green-soft:#12301F; --panel:#08101D; --panel-2:#10203A; --panel-ink:#E8EEF7; --panel-muted:#8FA2BC;
+  --shadow:0 30px 70px -35px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:24px}
+@media (max-width:600px){.wrap{padding-inline:18px}}
+h1,h2,h3{margin:0;text-wrap:balance;font-family:var(--display);letter-spacing:-0.025em}
+h2{font-weight:700;font-size:clamp(1.8rem,3.8vw,2.7rem);line-height:1.1}
+h3{font-weight:600;font-size:1.15rem;line-height:1.3;letter-spacing:-0.01em}
+p{margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.lede{color:var(--muted);font-size:1.08rem;max-width:58ch}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:.97rem;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease}
+.btn.primary{background:var(--grad);color:#fff;box-shadow:0 10px 26px -12px rgba(20,121,240,.8)}
+.btn.primary:hover{transform:translateY(-1px)}
+.btn.ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+section{padding-block:96px}
+@media (max-width:600px){section{padding-block:60px}}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:44px}
+.head.c{align-items:center;text-align:center}
+.head.c .lede{margin-inline:auto}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.35rem;letter-spacing:-0.03em}
+.brand img{width:38px;height:38px}
+.nav{display:flex;gap:28px;font-weight:600;font-size:.95rem}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.acts{display:flex;align-items:center;gap:10px}
+.signin{font-weight:700;text-decoration:none;font-size:.95rem;padding:0 6px}
+.ib{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.ib .moon{display:none}
+:root[data-theme="dark"] .ib .sun{display:none}:root[data-theme="dark"] .ib .moon{display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ib .sun{display:none}:root:not([data-theme="light"]) .ib .moon{display:block}}
+.menu{display:none}
+.mnav{display:none}
+@media (max-width:940px){
+  .nav,.signin{display:none}.menu{display:grid}
+  .mnav{display:block;position:fixed;inset:70px 0 auto 0;z-index:29;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 18px 18px;opacity:0;transform:translateY(-8px);pointer-events:none;transition:.18s}
+  .mnav.open{opacity:1;transform:none;pointer-events:auto}
+  .mnav a{display:block;padding:13px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
+}
+@media (max-width:420px){.top .btn.primary{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:64px 40px}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto;height:760px;background:radial-gradient(40% 50% at 20% 30%,rgba(20,121,240,.16),transparent 70%),radial-gradient(35% 45% at 80% 20%,rgba(47,207,127,.16),transparent 70%),radial-gradient(30% 40% at 55% 60%,rgba(18,181,214,.12),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.88rem;font-weight:600;box-shadow:0 6px 20px -14px rgba(15,39,72,.5)}
+.pill b{background:var(--grad);color:#fff;border-radius:999px;padding:3px 10px;font-size:.76rem}
+.hero h1{font-weight:800;font-size:clamp(2.8rem,7vw,5.4rem);line-height:.98;letter-spacing:-0.045em;margin-top:22px}
+.hero .lede{margin:22px auto 0;font-size:1.15rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-top:22px;font-size:.9rem;color:var(--muted);font-weight:600}
+.trust span{display:inline-flex;align-items:center;gap:6px}
+.trust svg{color:var(--green)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px}
+.step .n{width:44px;height:44px;border-radius:14px;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:700;margin-bottom:14px}
+.step p{color:var(--muted);font-size:.95rem;margin-top:6px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--display);color:var(--blue);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--muted);margin-top:10px}
+
+/* cta */
+.cta{text-align:center;background:var(--soft);border:1px solid var(--line);border-radius:30px;padding:60px 28px;position:relative;overflow:hidden}
+.cta img.logo{width:84px;height:84px;margin:0 auto 18px}
+.cta .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.cta .num{margin-top:20px;font-family:var(--mono);font-size:1.05rem;color:var(--muted)}
+.cta .num a{color:var(--ink);text-decoration:none;font-weight:500}
+
+footer{border-top:1px solid var(--line);padding-block:30px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px}
+footer .fb{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;color:var(--ink)}
+footer .fb img{width:28px;height:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.js .rv{opacity:1;transform:none}}
+
+
+/* page for one kind of business */
+.hero{background:#06101F;color:#EAF1FA;padding-block:64px 80px;isolation:isolate}
+.hero::before{inset:0;height:auto;background:radial-gradient(60% 55% at 50% 0%,rgba(20,121,240,.35),transparent 70%),radial-gradient(40% 40% at 85% 30%,rgba(47,207,127,.18),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;text-align:left}
+.hero h1{color:#fff;font-size:clamp(2.3rem,4.9vw,3.9rem);line-height:1.04;margin-top:18px}
+.hero .lede{color:#B7C6DB;margin:20px 0 0;max-width:48ch}
+.hero .ctas,.hero .trust{justify-content:flex-start}
+.hero .trust{color:#B7C6DB}
+.hero .eyebrow{color:#7FD4F0}
+.hero .btn.ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2);color:#fff}
+.mock{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:22px;box-shadow:0 60px 120px -40px rgba(0,0,0,.6);overflow:hidden}
+.mock .mt{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 18px;background:var(--soft);border-bottom:1px solid var(--line);font-weight:700}
+.mock .mt small{font-family:var(--mono);font-weight:500;font-size:.72rem;color:var(--muted)}
+.mock .load{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.mock .load div{border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-weight:700;font-size:.92rem}
+.mock .load small{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+.cr{display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line);font-size:.92rem}
+.cr:last-of-type{border-bottom:0}
+.cr small{display:block;color:var(--muted);font-size:.8rem}
+.cr .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.8rem}
+.tag{font-family:var(--mono);font-size:.7rem;padding:4px 9px;border-radius:999px;background:var(--blue-soft);color:var(--blue);white-space:nowrap}
+.tag.go{background:var(--green-soft);color:#0E7A45}
+:root[data-theme="dark"] .tag.go{color:#6FE3AA}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tag.go{color:#6FE3AA}}
+.mock .ft{padding:12px 18px 16px;color:var(--muted);font-size:.8rem}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:40px}}
+@media (max-width:480px){.mock .load{grid-template-columns:1fr 1fr}.mock .load div:last-child{grid-column:1/-1}.cr{padding-inline:14px}}
+.chat{display:grid;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--soft)}
+.chat p{justify-self:start;max-width:84%;background:var(--surface);border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:9px 13px;font-size:.88rem;line-height:1.45}
+.chat p.me{justify-self:end;background:var(--blue-soft);border-color:transparent;border-radius:16px 16px 4px 16px}
+.chat small{display:block;color:var(--muted);font-size:.74rem;margin-top:3px}
+.steps.four{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1000px){.steps.four{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.steps.four{grid-template-columns:1fr}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pair .box{background:var(--soft);border:1px solid var(--line);border-radius:22px;padding:28px}
+.pair ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.pair li{display:flex;gap:10px;align-items:flex-start}
+.pair li svg{flex:none;margin-top:4px}
+.pair .was li{color:var(--muted)}
+.pair .was svg{color:#C43B3B}.pair .now svg{color:#1BA863}
+@media (max-width:820px){.pair{grid-template-columns:1fr}}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feat article{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--surface)}
+.feat p{color:var(--muted);font-size:.95rem;margin-top:6px}
+@media (max-width:900px){.feat{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.feat{grid-template-columns:1fr}}
+.price{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:var(--panel);color:var(--panel-ink);border-radius:28px;padding:36px}
+.price p{color:var(--panel-muted);margin-top:8px;max-width:58ch}
+.price .amt{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1.1;margin-top:10px}
+.price .amt span{font-family:var(--body);font-weight:500;font-size:.95rem;color:var(--panel-muted)}
+.price .go{display:grid;gap:10px;min-width:230px}
+.price .btn.ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
+.price a.tl{color:#7FD4F0;text-align:center;font-size:.92rem}
+@media (max-width:820px){.price{grid-template-columns:1fr;padding:28px 24px}}
+.mbar{display:none}
+@media (max-width:700px){
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:35;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s ease}
+  .mbar.show{transform:none}
+  .mbar a{flex:1;padding:13px 10px}
+  footer{padding-bottom:90px}
+}
+@media (prefers-reduced-motion: reduce){.btn,.mbar{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="RingJust home"><img src="assets/icon.png" alt="" width="38" height="38"><span>Ring<span class="g">Just</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#story">How it works</a>
+      <a href="index.html#uses">Who it's for</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="download.html">Download</a>
+    </nav>
+    <div class="acts">
+      <a class="signin" href="https://app.ringjust.com">Sign in</a>
+      <button class="ib" id="themeBtn" type="button" aria-label="Switch between light and dark theme">
+        <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn primary" href="https://app.ringjust.com/trial?plan=starter">Start free trial</a>
+      <button class="ib menu" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Mobile"><a href="index.html#features">Features</a><a href="index.html#uses">Who it's for</a><a href="index.html#how">How it works</a><a href="index.html#pricing">Pricing</a><a href="index.html#faq">FAQ</a><a href="download.html">Download</a><a href="https://app.ringjust.com">Sign in</a></nav>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">For home services</span>
+        <h1>You're under a sink and the phone rings. <span class="g">Who gets the job?</span></h1>
+        <p class="lede">RingJust rings your whole crew at once, on laptops and phones. If nobody can pick up, it texts the customer back, so they know you will call before they try the next company.</p>
+        <div class="ctas">
+          <a class="btn primary" href="https://app.ringjust.com/trial?plan=starter">Start your free trial</a>
+          <a class="btn ghost" href="https://calendly.com/amitrodaindia/15min" target="_blank" rel="noopener">Book a 15-minute demo</a>
+        </div>
+        <div class="trust"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>14 days free</span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No card needed</span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Works in your browser</span></div>
+      </div>
+      <div class="mock" role="img" aria-label="Example of calls in RingJust: an answered call, a missed call that got a text back, and an after-hours call sent to the on-call mobile">
+        <div class="mt"><span>Calls today</span><small>EXAMPLE</small></div>
+        <div class="cr"><span class="av" style="background:#1479F0">CB</span><span>Carla B., water heater<small>9:12 AM, rang the crew, Sam took it</small></span><span class="tag go">Answered</span></div>
+        <div class="cr"><span class="av" style="background:#F59E0B">NW</span><span>New caller<small>11:40 AM, everyone on a job</small></span><span class="tag">Texted back</span></div>
+        <div class="chat"><p class="me">Sorry we missed your call! This is Ruiz Plumbing. We will call you back shortly, or reply here by text.</p><p>Kitchen sink is leaking. Can someone come today?</p></div>
+        <div class="cr"><span class="av" style="background:#0E9F6E">JW</span><span>Joe W., no heat<small>8:55 PM, after hours</small></span><span class="tag">On-call mobile</span></div>
+        <div class="ft">Made-up company and people, to show how it works.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="head c"><span class="eyebrow">How it works</span><h2>One number on the truck, and the whole crew behind it</h2></div>
+      <div class="steps four">
+        <div class="step"><span class="n">1</span><h3>Put one number on the truck</h3><p>Pick a local number by area code, or bring the one your customers know.</p></div>
+        <div class="step"><span class="n">2</span><h3>Everyone's phone rings</h3><p>In the phone app, the browser, or forwarded to a mobile. The first free person takes it.</p></div>
+        <div class="step"><span class="n">3</span><h3>Nobody free? A text goes out</h3><p>The customer hears from you straight away, and can text back what is wrong.</p></div>
+        <div class="step"><span class="n">4</span><h3>Call back knowing the job</h3><p>The call, the texts and your notes are on the customer's record before you dial.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head c"><h2>The missed call is the expensive one</h2></div>
+      <div class="pair">
+        <div class="box was"><h3>When it is the owner's mobile</h3><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>It rings while your hands are full</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>The customer calls the next company</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>The address is on the back of a receipt</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>You find out on Friday who you never called back</span></li></ul></div>
+        <div class="box now"><h3>When it is RingJust</h3><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The call finds whoever is free</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>A text holds the job until you call</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The address and notes stay with the customer</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Missed calls sit in a list until someone returns them</span></li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" style="padding-top:0">
+    <div class="wrap">
+      <div class="head c"><span class="eyebrow">Also for your crew</span><h2>Less phone tag, more jobs</h2></div>
+      <div class="feat">
+        <article><h3>Emergency calls after hours</h3><p>Send calls after closing to the mobile of whoever is on call, or to voicemail.</p></article>
+        <article><h3>A phone menu</h3><p>Press 1 for an emergency, 2 for a quote, and the call goes to the right person.</p></article>
+        <article><h3>Text the customer</h3><p>"On my way" from the company number, so your crew keeps their own numbers private.</p></article>
+        <article><h3>The customer's history</h3><p>What you fixed last time, what you quoted and what they asked for, on one record.</p></article>
+        <article><h3>Voicemail in one place</h3><p>Everyone sees it, and everyone sees who called back.</p></article>
+        <article><h3>Reports</h3><p>How many calls you got, how many you missed, and when the busy hours are.</p></article>
+      </div>
+      <!-- Customer quotes go here once a real customer has agreed to one, with their name and company. Do not add an invented one. -->
+    </div>
+  </section>
+
+  <section id="price" style="padding-top:0">
+    <div class="wrap">
+      <div class="price">
+        <div><h2>The Starter plan covers a small crew</h2><div class="amt">$24 <span>a user, per month</span></div>
+        <p>Or $19 a user per month, billed yearly. Calls and texts are billed by use on the same invoice. Try it free for 14 days first, with no card.</p></div>
+        <div class="go"><a class="btn primary" href="https://app.ringjust.com/trial?plan=starter">Start your free trial</a><a class="btn ghost" href="https://calendly.com/amitrodaindia/15min" target="_blank" rel="noopener">Book a 15-minute demo</a><a class="tl" href="index.html#pricing">Compare all plans</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="head c"><span class="eyebrow">FAQ</span><h2>What crews ask us</h2></div>
+      <div class="faq"><details><summary>Does my crew need new phones?</summary><p>No. RingJust is an app on the phone they have, or a page in the browser. You can also forward calls to any mobile.</p></details><details><summary>Can I change the text a missed caller gets?</summary><p>Yes. You write the words, and switch it on in Settings. Each caller gets it at most once in 12 hours, and it goes to US and Canadian numbers. At night it waits until morning.</p></details><details><summary>When do texts start working?</summary><p>US mobile carriers ask every business to register before it texts from a local number. You fill in the form in RingJust and we send it to them. They decide how long it takes, and they charge a small one-time fee and a monthly fee. Calls, voicemail and forwarding do not wait for it. If you run the business as a sole proprietor, talk to us first, because that registration has an extra step.</p></details><details><summary>Will my own voicemail answer a customer?</summary><p>No. A forwarded call asks you to press 1 first, so a phone that is off or busy never takes the call.</p></details><details><summary>Can we keep our number?</summary><p>Yes. We help you move your current number to RingJust, or you can start with a new local number.</p></details><details><summary>How does the trial work?</summary><p>Tell us your company and work email, and we email you a link to make your login. The trial lasts 14 days, needs no card, and nothing is charged automatically when it ends.</p></details></div>
+    </div>
+  </section>
+
+  <section id="start" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <img class="logo" src="assets/icon.png" alt="" width="84" height="84" loading="lazy">
+        <h2>Finish the job in front of you. <span class="g">Keep the next one.</span></h2>
+        <p class="lede" style="margin:14px auto 0">Start free for 14 days, no card needed. Or book 15 minutes and we will show you around first.</p>
+        <div class="ctas"><a class="btn primary" href="https://app.ringjust.com/trial?plan=starter">Start your free trial</a><a class="btn ghost" href="https://calendly.com/amitrodaindia/15min" target="_blank" rel="noopener">Book a 15-minute demo</a></div>
+        <p class="num">Or call us: <a href="tel:+18155224115">+1 (815) 522-4115</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="mbar" id="mbar"><a class="btn primary" href="https://app.ringjust.com/trial?plan=starter">Start free trial</a><a class="btn ghost" href="https://calendly.com/amitrodaindia/15min" target="_blank" rel="noopener">Book a demo</a></div>
+<footer>
+  <div class="wrap">
+    <span class="fb"><img src="assets/icon.png" alt="" width="28" height="28">RingJust</span>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="index.html#pricing">Pricing</a><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://app.ringjust.com">Sign in</a></nav>
+    <span>© <span id="yr">2026</span> RingJust. All rights reserved.</span>
+  </div>
+</footer>
+<script>
+(function(){
+  var hdr=document.querySelector(".top"), mbar=document.getElementById("mbar"), hero=document.querySelector(".hero"), end=document.getElementById("start");
+  function sc(){ hdr.classList.toggle("scrolled",window.scrollY>8); mbar.classList.toggle("show",window.scrollY>hero.offsetHeight*.7&&end.getBoundingClientRect().top>window.innerHeight); }
+  window.addEventListener("scroll",sc,{passive:true}); sc();
+  var mb=document.getElementById("menuBtn"), mn=document.getElementById("mnav");
+  function setM(o){ mn.classList.toggle("open",o); mb.setAttribute("aria-expanded",o?"true":"false"); mb.setAttribute("aria-label",o?"Close menu":"Open menu"); }
+  mb.addEventListener("click",function(){ setM(!mn.classList.contains("open")); }); mn.addEventListener("click",function(e){ if(e.target.tagName==="A") setM(false); }); document.addEventListener("keydown",function(e){ if(e.key==="Escape") setM(false); });
+  document.getElementById("themeBtn").addEventListener("click",function(){ var r=document.documentElement, c=r.getAttribute("data-theme"); if(!c){ c=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"; } var n=c==="dark"?"light":"dark"; r.setAttribute("data-theme",n); try{localStorage.setItem("rj-theme",n);}catch(e){} });
+  document.getElementById("yr").textContent=new Date().getFullYear();
+})();
+</script>
+<script src="assets/visits.js" defer></script>
+</body>
+</html>
