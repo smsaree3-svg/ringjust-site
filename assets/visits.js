@@ -1,5 +1,6 @@
 // Which ad or post brought a visitor, and how many visits each page gets. No cookies, nothing kept on the visitor's device and
-// no visitor id: the page counts itself once, and hands the ad's name (the utm_ words in the address) to the trial form.
+// no visitor id: each page tells RingJust it was opened, and hands the ad's name (the utm_ words in the address) to the trial
+// form. What RingJust keeps, and for how long, is on the privacy page.
 (function () {
   "use strict";
   var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"], q = new URLSearchParams(location.search), tag = {};
@@ -28,9 +29,9 @@
   function count(what) {
     if (navigator.globalPrivacyControl || navigator.doNotTrack === "1" || location.hostname !== "ringjust.com") return;
     try {
-      var n = new URLSearchParams({ what: what, page: page, source: tag.utm_source || "", medium: tag.utm_medium || "", campaign: tag.utm_campaign || "", content: tag.utm_content || "" });
+      var n = new URLSearchParams({ what: what, page: page, source: tag.utm_source || "", medium: tag.utm_medium || "", campaign: tag.utm_campaign || "", content: tag.utm_content || "", site: own ? "" : ref });
       fetch("https://app.ringjust.com/site-count?" + n, { mode: "no-cors", credentials: "omit", referrerPolicy: "no-referrer", keepalive: true, cache: "no-store" }).catch(function () {});
     } catch (e) { /* counting never gets in the way */ }
   }
-  if (!own) count("visit");
+  count(own ? "view" : "visit");
 })();
